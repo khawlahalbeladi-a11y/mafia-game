@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#22070f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>MAFIA – THE CITY HAS SECRETS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg"><div class="moon"></div><div class="skyline"></div></div>
+<div id="app">
+  <header id="top">
+    <div class="top-side">
+      <button id="btn-fx" class="chip" type="button">🔊 المؤثرات</button>
+      <div id="fx-pop" class="pop" hidden>
+        <label class="row"><span>الصوت</span><input id="fx-on" type="checkbox" checked></label>
+        <label class="row"><span>المستوى</span><input id="fx-vol" type="range" min="0" max="100" value="50"></label>
+        <label class="row"><span>الاهتزاز</span><input id="fx-vib" type="checkbox" checked></label>
+      </div>
+    </div>
+    <div class="logo">
+      <div class="logo-main">MAFIA</div>
+      <div class="logo-sub">THE CITY HAS SECRETS</div>
+    </div>
+    <div class="top-side end"><button id="btn-exit" class="chip" type="button" hidden>الخروج ⎋</button></div>
+  </header>
+  <div id="net" class="net" hidden>جارٍ إعادة الاتصال…</div>
+  <main id="stage"></main>
+</div>
+<div id="toasts"></div>
+<div id="modal" class="modal" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
